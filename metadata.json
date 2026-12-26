@@ -1,0 +1,14 @@
+{
+  "username": "7toCR",
+  "generated_at": "2026-12-26T05:52:45.567420+00:00",
+  "first_active_date": "2026-04-03",
+  "last_date": "2026-12-26",
+  "active_days": 18,
+  "total_contributions": 46,
+  "duration_seconds": 48.0,
+  "window_days": 365,
+  "window_start": "2025-12-27",
+  "ordering": "nearest-reachable",
+  "route": "nearest-food-grid",
+  "growth_rule": "one segment per active contribution day"
+}
